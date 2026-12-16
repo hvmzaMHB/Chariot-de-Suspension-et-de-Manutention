@@ -44,5 +44,8 @@ Le programme est structuré autour d'un bloc d'organisation cyclique (`OB1`), d'
 9. **Étape `80` (Retour position initiale `REF`) :** translation vers la gauche jusqu'à la fin de course gauche (`fc_Ga`) → retour de `Etape` à `0`.
 
 ---
-
+## Stack technique
+### Logiciels
+* **Siemens TIA Portal**
+* **Siemens WinCC**
 
